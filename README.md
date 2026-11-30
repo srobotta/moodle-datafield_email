@@ -1,8 +1,8 @@
 # Database Field Email
 
-![Release](https://img.shields.io/badge/Release-1.8-blue.svg)
+![Release](https://img.shields.io/badge/Release-1.9-blue.svg)
 [![Moodle Plugin CI](https://github.com/srobotta/moodle-datafield_email/actions/workflows/moodle-plugin-ci.yml/badge.svg)](https://github.com/srobotta/moodle-datafield_email/actions/workflows/moodle-plugin-ci.yml)
-[![Moodle Support](https://img.shields.io/badge/Moodle-4.1--5.3-orange)](https://github.com/srobotta/moodle-datafield_email/actions)
+[![Moodle Support](https://img.shields.io/badge/Moodle-4.5--5.3-orange)](https://github.com/srobotta/moodle-datafield_email/actions)
 [![License GPL-3.0](https://img.shields.io/github/license/srobotta/moodle-datafield_email?color=lightgrey)](https://github.com/srobotta/moodle-datafield_email/blob/main/LICENSE)
 
 This plugin provides an additional field type email for the database activity.
@@ -33,6 +33,12 @@ link in the view templates. If the checkbox is not checked, then
 the plain email value is printed without any modification.
 
 ## Version History
+
+### 1.9
+
+- Add validation for email addresses on import and display existing values.
+- Remove support for earlier versions of Moodle before 4.5.
+- Remove icon copy into main pix folder during the installation of the plugin.
 
 ### 1.8
 
