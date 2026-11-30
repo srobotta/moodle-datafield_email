@@ -126,11 +126,12 @@ class data_field_email extends data_field_base {
         }
 
         if (!$this->field->param1) {
-            return $email;
+            return s($email);
         }
         // If param1 is set, then we need to create a mailto link.
         $attributes = ['class' => 'data-field-link'];
-        return html_writer::link("mailto:{$email}", $email, $attributes);
+        $href = 'mailto:' . str_replace('%40', '@', rawurlencode($email));
+        return html_writer::link($href, s($email), $attributes);
     }
 
     /**
