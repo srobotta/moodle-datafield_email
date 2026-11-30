@@ -29,7 +29,6 @@ use mod_data\local\importer\csv_entries_importer;
  */
 #[\PHPUnit\Framework\Attributes\CoversClass(\data_field_email::class)]
 final class entries_import_test extends \advanced_testcase {
-
     /**
      * Set up function.
      */
@@ -85,6 +84,7 @@ final class entries_import_test extends \advanced_testcase {
      * Valid email addresses are imported as they are, while invalid values are
      * cleaned by PARAM_EMAIL and therefore end up empty.
      *
+     * @covers \data_field_email::update_content_import()
      * @throws dml_exception
      */
     public function test_import_email(): void {
@@ -110,10 +110,13 @@ final class entries_import_test extends \advanced_testcase {
         $this->assertCount(4, $records);
         foreach ($records as $record) {
             $identifier = $record->items['ID']->content;
-            $this->assertEquals($expectedemails[$identifier], $record->items['Email']->content,
+            $this->assertEquals(
+                $expectedemails[$identifier],
+                $record->items['Email']->content,
                 "The imported email for the record at position \"$identifier\" " .
                 "which is \"{$record->items['Email']->content}\" does not match the expected value " .
-                "\"{$expectedemails[$identifier]}\".");
+                "\"{$expectedemails[$identifier]}\"."
+            );
         }
         $this->assertCount(4, $importer->get_added_records_messages());
     }
