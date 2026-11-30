@@ -1,6 +1,7 @@
 # Database Field Email
 
 ![Release](https://img.shields.io/badge/Release-1.9-blue.svg)
+[![MDL Shield](https://img.shields.io/endpoint?url=https%3A%2F%2Fmdlshield.com%2Fapi%2Fbadge%2Fdatafield_email)](https://mdlshield.com/plugins/datafield_email)
 [![Moodle Plugin CI](https://github.com/srobotta/moodle-datafield_email/actions/workflows/moodle-plugin-ci.yml/badge.svg)](https://github.com/srobotta/moodle-datafield_email/actions/workflows/moodle-plugin-ci.yml)
 [![Moodle Support](https://img.shields.io/badge/Moodle-4.5--5.3-orange)](https://github.com/srobotta/moodle-datafield_email/actions)
 [![License GPL-3.0](https://img.shields.io/github/license/srobotta/moodle-datafield_email?color=lightgrey)](https://github.com/srobotta/moodle-datafield_email/blob/main/LICENSE)
