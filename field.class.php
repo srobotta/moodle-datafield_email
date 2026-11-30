@@ -132,7 +132,7 @@ class data_field_email extends data_field_base {
         if (!$content || !$content->content) {
             return '';
         }
-        $email = self::get_content_value($content);
+        $email = clean_param(self::get_content_value($content), PARAM_EMAIL);
         if (empty($email)) {
             return '';
         }
@@ -171,6 +171,28 @@ class data_field_email extends data_field_base {
      */
     public function update_content($recordid, $value, $name = '') {
         return parent::update_content($recordid, clean_param($value, PARAM_EMAIL), $name);
+    }
+
+    /**
+     * Make sure that the inserted email record is really and email address.
+     * This is pretty much the same as update_content() except that the insert
+     * is done directly without looking up an old record that does not exist on
+     * a fresh import.
+     *
+     * @param int $recordid
+     * @param string $value
+     * @param string $name
+     * @return int inserted id
+     */
+    public function update_content_import(int $recordid, string $value, string $name) {
+        global $DB;
+        $content = new stdClass();
+        $content = (object)[
+            'fieldid' => $this->field->id,
+            'content' => clean_param($value, PARAM_EMAIL),
+            'recordid' => $recordid,
+        ];
+        return $DB->insert_record('data_content', $content);
     }
 
     /**
