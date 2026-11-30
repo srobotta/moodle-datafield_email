@@ -1,0 +1,21 @@
+# camp listing manifest — descriptive content for your plugin's page.
+# Edit freely and commit; camp ingests this file at each tagged release.
+# Schema: https://camp-registry.org/schema/listing.schema.json
+name: datafield_email
+summary: This plugin provides an additional field type email for the database activity.
+description: |
+  This plugin adds a field type of email to the database activity.
+  It looks similar to the shorttext type field but accepts
+  syntacticlally correct email addresses only.
+labels:
+  # Required disclosure labels — pick all that apply (RFC §4.7):
+  #   fully-free | freemium | paid-service | external-account
+  #   donation-supported | commercial-support-available
+  #   requires-core-patch (needs modifications to Moodle core to work)
+  - fully-free
+# screenshots:
+#   - path: .camp/screenshots/overview.png
+#     caption: Main view
+links:
+#   docs: https://…
+  issues: https://github.com/srobotta/moodle-datafield_email/issues
