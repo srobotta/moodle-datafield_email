@@ -44,18 +44,6 @@ class data_field_email extends data_field_base {
     }
 
     /**
-     * Prints the respective type icon for the field type (when managing the fields).
-     *
-     * @return string
-     */
-    public function image() {
-        global $OUTPUT;
-
-        // Show the custom icon on a email field in the fields list.
-        return $OUTPUT->pix_icon('email', 'email', 'datafield_email');
-    }
-
-    /**
      * Sample object for the preview.
      * @param int $recordid
      * @return stdClass

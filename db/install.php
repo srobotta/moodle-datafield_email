@@ -26,6 +26,4 @@
  * Database email field install code
  */
 function xmldb_datafield_email_install() {
-    // Do this check on each upgrade, in case someone messed up the icons.
-    \datafield_email\install::copyicon();
 }
