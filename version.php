@@ -23,9 +23,9 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$plugin->version   = 2026100900;        // The current plugin version (Date: YYYYMMDDXX).
-$plugin->requires  = 2022112808;        // Requires this Moodle version (4.1).
+$plugin->version   = 2026100901;        // The current plugin version (Date: YYYYMMDDXX).
+$plugin->requires  = 2024100700;        // Requires this Moodle version (4.5).
 $plugin->component = 'datafield_email'; // Full name of the plugin (used for diagnostics).
 $plugin->release   = '1.8';             // Readable version of this plugin.
 $plugin->maturity  = MATURITY_STABLE;   // Maturity of this plugin.
-$plugin->supported = [401, 503];
+$plugin->supported = [405, 503];
